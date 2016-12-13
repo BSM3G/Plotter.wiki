@@ -1,10 +1,29 @@
 # Plotter
+- [Things to Come](#things-to-come)
+- [New Things](#new-things)
+- [How To Run](#how-to-run)
+- [Config File](#config-file)
+- [Style File](#style-file)
 
 ## Things to come
 
-There currently isn't a way to plot signal (you can make it a background act like a background, the the actual functionality hasn't been fully added to the code
-
 More flexible legend position/sizer.  Maybe a dynamic system to have the legend not obscure the graph.  Long term goal
+
+## New things
+
+Now the Plotter has the ability to use Scale Factors.  Just put this after the type name of the file ie
+
+```
+<INFILE NAME>  <OUTFILE NAME> <XSEC> <SKIM EFF> <TYPE> <SCALE FACTOR>
+```
+The scale factor is optional, so this change is compatible with the old configuration files.
+
+The other change is the cross-section, when set to a negative number, the input file is not normalized.  This gives the same sort of functionality as the viewing the infile as data (ie not changed), but it is treated as a background.  
+
+The intended use is for making data driven QCD possible.  This would look like in the config file:
+```
+files/Data.root QCD.root -1 1 bg <SF> //Here the skim efficiency doesn't matter and SF is the QCD SF
+```
 
 # How to Run
 
@@ -14,7 +33,7 @@ make
 ./Plotter config/<YOUR CONFIG FILE>
 ```
 
-The config files are given names based on the update time, so to make sure you are using the correct values for cross-section and luminosity, use the newest config file
+The config files are given names based on the update time, so to make sure you are using the correct values for cross-section and luminosity, use the newest config file (will be updated on semi-regular basis)
 
 To change the looks of the graph, most of the style options are in the style directory.  The default style is used if nothing is specified in the config file, but any personal style can be made
 
@@ -81,7 +100,6 @@ There are a few Plotter specific style variables though:
 
 The style file is read in by the Style Class, so if any features want to be added, be sure to have them read in properly by the Style Class
 
-##
 
 
 
