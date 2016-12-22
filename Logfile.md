@@ -18,7 +18,7 @@ Logfile(string logname);
 ```
 The constructor simply opens up an outfile file with the name given.  If none is given, the default is `log.txt`.
 
-##
+## Public Functions
 ```cpp
 void setHeader(vector<string> plotnames)
 ```
