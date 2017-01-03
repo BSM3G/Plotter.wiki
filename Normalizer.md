@@ -14,7 +14,7 @@ SF_noCuts = cross-section * Luminosity / Total # Events
 ```
 This only works if we have no cuts in our graphs, else we need to incorporate the fact that only a faction of events passed the cuts, so we get:
 ```
-SF = cross-section * Luminosity / # Passing Events * (# Passing Events / Total # Events)
+SF = SF_noCuts * (# Passing Events / Total # Events)
    = cross-section * Luminosity / Total # Events
 ```
 In case of a skim efficiency (which is a scale factor to adjust the real total number of events in Monte Carlos), we multiple our scale factor by the skim efficiency to get the final result.
@@ -47,7 +47,8 @@ void setLumi(double);
 void setValues(vector<string>);
    //Takes input values and sets information for Plotter (used in Constructor)
 void setUse();
-   //If the output was not going to be made (ie use==2), set it to 1 so the graph is renormalized
+   //If the output was not going to be made (ie use==2), set it to 1 so the graph
+   //is renormalized
 ```
 
 ### Others
