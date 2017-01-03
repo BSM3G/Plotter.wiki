@@ -44,7 +44,7 @@ As with all BSM3G code, these config files support C++ and Python commenting (`/
 
 ## Style File
 
-Style files are simply holders for the information that will go into the overall TStyle class for each graph.  Benefits are that the style for the graphs are easily configured and allow for different styles for different uses (eg different styles for different journals).  The drawback is these styles are global so minor tweaks still require changing in ROOT or making changes to the Plotter code.  These files actually interface with a helper class called `Style`.  To read more in depth about this class, please go [here](../Style)
+Style files are simply holders for the information that will go into the overall TStyle class for each graph.  Benefits are that the style for the graphs are easily configured and allow for different styles for different uses (eg different styles for different journals).  The drawback is these styles are global so minor tweaks still require changing in ROOT or making changes to the Plotter code.  These files actually interface with a helper class called `Style`.  To read more in depth about this class, please go [here](../wiki/Style)
 
 Regardless, if you look in the file `style/default`, you will see a long list of variables, some with numbers after them, some without.  This list is all of the variables that can be changed in the TStyle class.  The style file only reads in variables that have a input value after them, so all of the variables without numbers are skipped.  
 
