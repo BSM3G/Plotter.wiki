@@ -14,7 +14,7 @@ style      cms
 
 files/Data.root Data.root
 
-files/DYJetsToLL_M-10to50_amcatnloFXFX.root    DY+Jets.root    18610     0.999226 bg
+files/DYJetsToLL_M-10to50_amcatnloFXFX.root  DY+Jets.root  18610   0.999226 bg
 ...
 ...
 file/Signal.root   Signal.root #### ### sig
