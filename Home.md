@@ -1,15 +1,13 @@
 # Plotter
-- [Things to Come](#things-to-come)
 - [New Things](#new-things)
 - [How To Run](#how-to-run)
 - [Config File](#config-file)
 - [Style File](#style-file)
 
-## Things to come
-
-More flexible legend position/sizer.  Maybe a dynamic system to have the legend not obscure the graph.  Long term goal
-
 ## New things
+
+Check here for any new features that have been added to the code!
+
 ### Scale Factors
 Now the Plotter has the ability to use Scale Factors.  Just put this after the type name of the file ie
 
@@ -47,7 +45,7 @@ Spaces don't matter since these are comma separated values.
 
 # How to Run
 
-simply type
+To make the files and run them, simply type
 ```
 make
 ./Plotter config/<YOUR CONFIG FILE>
@@ -55,10 +53,13 @@ make
 
 The config files are given names based on the update time, so to make sure you are using the correct values for cross-section and luminosity, use the newest config file (will be updated on semi-regular basis)
 
-To change the looks of the graph, most of the style options are in the style directory.  The default style is used if nothing is specified in the config file, but any personal style can be made
-
-More documentation on the styles to come.
-
 This plotter is made for making stack plots and associated information.  Because it is made for making stack plots, a background is needed for the program.  It will crash if you do not have a background.
 
-For the plotter to work, there are two main files that are needed for the program to run: the config file and the style file
+To change the looks of the graph, most of the style options are in the style directory.  The default style is used if nothing is specified in the config file, but any personal style can be made
+
+To learn more about the config files, look at [[the config wiki page|Config-Files]]
+
+To learn more about the different options available to alter functions of the code, look at [[the command line wiki page|Commandline-Options]]
+
+
+
