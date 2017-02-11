@@ -1,9 +1,11 @@
 [**Home**](.)
+***
+__Class information:__
 
-Class information:
-+ [Normalizer](./Normalizer)
-+ [Plotter](./Plotter)
-+ [Style](./Style)
-+ [Logfile](./Logfile)
+* [Normalizer](./Normalizer)
+* [Plotter](./Plotter)
+* [Style](./Style)
+* [Logfile](./Logfile)
 
+*****
 [**Input Files**](./Config-Files)
