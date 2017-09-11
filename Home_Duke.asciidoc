@@ -2,34 +2,34 @@
 
 == Introduction
 
-1 - https://gitlab.cern.ch/aachen-3a/plotlib/wikis/Setup[Setup]
+1 - https://github.com/BSM3G/Plotter/wiki//Setup[Setup]
 
 How do you set up your enviroment to use this plotting library.
 
-2 - https://gitlab.cern.ch/aachen-3a/plotlib/wikis/Your-First-Plot[Your first plot]
+2 - https://github.com/BSM3G/Plotter/wiki//Your-First-Plot[Your first plot]
 
 What do you need to do to create your first plot.
 
-3 - https://gitlab.cern.ch/aachen-3a/plotlib/wikis/Additional-plots[Additional plots]
+3 - https://github.com/BSM3G/Plotter/wiki//Additional-plots[Additional plots]
 
 If you want to have additional plots, like a ratio, this functionallity is explained here.
 
-4 - https://gitlab.cern.ch/aachen-3a/plotlib/wikis/Systematic-bands[Systematic bands]
+4 - https://github.com/BSM3G/Plotter/wiki//Systematic-bands[Systematic bands]
 
 To add one or more systematic uncertainty band to your plot you need the functions introduced here.
 
-5 - https://gitlab.cern.ch/aachen-3a/plotlib/wikis/Second-y-Axis[Second y-Axis]
+5 - https://github.com/BSM3G/Plotter/wiki//Second-y-Axis[Second y-Axis]
 
 Here the function to plot additional histograms on a second y-Axis in the same plot are explained.
 
-6 - https://gitlab.cern.ch/aachen-3a/plotlib/wikis/Interactive-mode[Interactive mode]
+6 - https://github.com/BSM3G/Plotter/wiki//Interactive-mode[Interactive mode]
 
 If you want to use the matplotlib browser to make some final modifications of your plot, you will need the functions explained here.
 
-7 - https://gitlab.cern.ch/aachen-3a/plotlib/wikis/Additional-plotting-objects[Additional object plotting]
+7 - https://github.com/BSM3G/Plotter/wiki//Additional-plotting-objects[Additional object plotting]
 
 If you want to add some user specific feature to your plot, this functionality is explained in this section. 
 
-8 - https://gitlab.cern.ch/aachen-3a/plotlib/wikis/2D-Plots[2D Plots]
+8 - https://github.com/BSM3G/Plotter/wiki//2D-Plots[2D Plots]
 
 To get some nice 2D plots with a similar functionality as the 1D plots, you can use the functions introduced here.
