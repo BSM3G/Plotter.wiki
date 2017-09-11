@@ -1,0 +1,51 @@
+== Setup
+
+=== Get TAPAS
+To get the plotting library, you need to check out the repository from GitLab and call the bootstracp script to set up everything. A more detailed documentation of the different possibilities to set up your TAPAS enviroment can be found at https://gitlab.cern.ch/aachen-3a/tapas[TAPAS]
+
+=== Get rootpy
+
+To use DukePlotALot you need to have www.rootpy.org/(rootpy), which you can obtain from:
+[source, git]
+----
+git clone git://github.com/rootpy/rootpy.git
+----
+To install rootpy you then call
+[source, bash]
+----
+python setup.py install --user
+----
+and follow the instructions.
+
+=== Set up your enviroment
+
+For your everyday usage you need to set up CMSSW (to get a newer Matplotlib version) and set up the TAPAS enviroment by calling:
+[source, bash]
+----
+    source .../TAPAS/setenv_tapas.sh
+----
+This includes all library functions of DukePlotALot to the python path and can therefore called by every python program in this enviroment.
+
+== Includes
+
+In your python script you now want to include:
+[source, python]
+----
+    from DukePlotALot import *
+----
+Other helpfull functions that you might want to include for the histogram handling:
+[source, python]
+----
+from plotlib import HistStorage, getColorList, getDictValue, HistStorageContainer
+try:
+    from collections import OrderedDict
+except ImportError:
+    from ordered import OrderedDict
+
+from rootpy.plotting.views import ScaleView
+----
+To modify the style of plots you need to work with the style_container via the include of:
+[source, python]
+----
+import style_class as sc
+----
