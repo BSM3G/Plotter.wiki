@@ -14,7 +14,7 @@ What do you need to do to create your first plot.
 
 If you want to have additional plots, like a ratio, this functionallity is explained here.
 
-4 - [Use of the histStorage Class](./HistStorage)
+4 - https://github.com/BSM3G/Plotter/wiki//Additional-plots[Use of the HistStorage Class]
 
 If you want to manage your histograms in one place. Use this class (independent of the plotter)
 
