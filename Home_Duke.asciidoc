@@ -14,26 +14,30 @@ What do you need to do to create your first plot.
 
 If you want to have additional plots, like a ratio, this functionallity is explained here.
 
-4 - https://github.com/BSM3G/Plotter/wiki//Systematic-bands[Systematic bands]
+4 - [Use of the histStorage Class](./HistStorage)
+
+If you want to manage your histograms in one place. Use this class (independent of the plotter)
+
+5 - https://github.com/BSM3G/Plotter/wiki//Systematic-bands[Systematic bands]
 
 To add one or more systematic uncertainty band to your plot you need the functions introduced here.
 
-5 - https://github.com/BSM3G/Plotter/wiki//Second-y-Axis[Second y-Axis]
+6 - https://github.com/BSM3G/Plotter/wiki//Second-y-Axis[Second y-Axis]
 
 Here the function to plot additional histograms on a second y-Axis in the same plot are explained.
 
-6 - https://github.com/BSM3G/Plotter/wiki//Interactive-mode[Interactive mode]
+7 - https://github.com/BSM3G/Plotter/wiki//Interactive-mode[Interactive mode]
 
 If you want to use the matplotlib browser to make some final modifications of your plot, you will need the functions explained here.
 
-7 - https://github.com/BSM3G/Plotter/wiki//Additional-plotting-objects[Additional object plotting]
+8 - https://github.com/BSM3G/Plotter/wiki//Additional-plotting-objects[Additional object plotting]
 
 If you want to add some user specific feature to your plot, this functionality is explained in this section. 
 
-8 - https://github.com/BSM3G/Plotter/wiki//2D-Plots[2D Plots]
+9 - https://github.com/BSM3G/Plotter/wiki//2D-Plots[2D Plots]
 
 If you want to plot trees, see this section.
 
-9 - https://github.com/BSM3G/Plotter/wiki/Tree[Tree]
+10 - https://github.com/BSM3G/Plotter/wiki/Tree[Tree]
 
 To get some nice 2D plots with a similar functionality as the 1D plots, you can use the functions introduced here.
