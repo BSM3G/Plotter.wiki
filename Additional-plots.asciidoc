@@ -6,11 +6,13 @@ test.Add_plot('Ratio',pos=1, height=15)
 test.Add_plot('DiffRatio_width_increase',pos=2, height=15)
 ----
 At the moment there are these implementations:
-    * Ratio
-    * Diff
-    * Signi
-    * DiffRatio
-    * DiffRatio_width_increase
-    * SoverSplusB
-    * Empty
+
+* Ratio
+* Diff
+* Signi
+* DiffRatio
+* DiffRatio_width_increase
+* SoverSplusB
+* Empty
+
 You can use Empty and put your complicated ratio there, or implement it in the Duke.
