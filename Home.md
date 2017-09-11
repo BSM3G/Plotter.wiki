@@ -62,4 +62,8 @@ To learn more about the config files, look at [[the config wiki page|Config-File
 To learn more about the different options available to alter functions of the code, look at [[the command line wiki page|Commandline-Options]]
 
 
+If you want to know more about the python plotter, see [[Home for Duke|Home_Duke]]
+
+
+
 
