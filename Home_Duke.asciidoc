@@ -32,4 +32,8 @@ If you want to add some user specific feature to your plot, this functionality i
 
 8 - https://github.com/BSM3G/Plotter/wiki//2D-Plots[2D Plots]
 
+If you want to plot trees, see this section.
+
+9 - https://github.com/BSM3G/Plotter/wiki/Tree[Tree]
+
 To get some nice 2D plots with a similar functionality as the 1D plots, you can use the functions introduced here.
