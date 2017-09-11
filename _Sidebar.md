@@ -11,4 +11,4 @@ __Class information:__
 [**Input Files**](./Config-Files)
 
 *****
- * [Home_Duke](.Home Duke)
+ * [Home Duke](.Home_Duke)
