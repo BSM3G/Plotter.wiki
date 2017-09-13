@@ -1,7 +1,7 @@
 == Setup
 
 === Get TAPAS
-To get the plotting library, you need to check out the repository from GitLab and call the bootstracp script to set up everything. A more detailed documentation of the different possibilities to set up your TAPAS enviroment can be found at https://gitlab.cern.ch/aachen-3a/tapas[TAPAS]
+To get the plotting library, you need to check out the repository from GitLab and call the bootstracp script to set up everything.
 
 === Get rootpy
 
@@ -22,7 +22,7 @@ and follow the instructions.
 For your everyday usage you need to set up CMSSW (to get a newer Matplotlib version) and set up the TAPAS enviroment by calling:
 [source, bash]
 ----
-    source .../TAPAS/setenv_tapas.sh
+    source Plotter/setenv.sh
 ----
 This includes all library functions of DukePlotALot to the python path and can therefore called by every python program in this enviroment.
 
