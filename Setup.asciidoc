@@ -1,8 +1,5 @@
 == Setup
 
-=== Get TAPAS
-To get the plotting library, you need to check out the repository from GitLab and call the bootstracp script to set up everything.
-
 === Get rootpy
 
 To use DukePlotALot you need to have www.rootpy.org/(rootpy), which you can obtain from:
