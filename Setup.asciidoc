@@ -19,7 +19,7 @@ and follow the instructions.
 For your everyday usage you need to set up CMSSW (to get a newer Matplotlib version) and set up the TAPAS enviroment by calling:
 [source, bash]
 ----
-    source Plotter/setenv.sh
+    source Plotter/set_env.sh
 ----
 This includes all library functions of DukePlotALot to the python path and can therefore called by every python program in this enviroment.
 
