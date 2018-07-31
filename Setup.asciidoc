@@ -14,14 +14,14 @@ python setup.py install --user
 ----
 and follow the instructions.
 
-=== Set up your enviroment
+=== Set up your environment
 
-For your everyday usage you need to set up CMSSW (to get a newer Matplotlib version) and set up the TAPAS enviroment by calling:
+For your everyday usage you need to set up CMSSW (to get a newer Matplotlib version) and set up the Plotter environment by calling:
 [source, bash]
 ----
     source Plotter/set_env.sh
 ----
-This includes all library functions of DukePlotALot to the python path and can therefore called by every python program in this enviroment.
+This includes all library functions of DukePlotALot to the python path and can therefore called by every python program in this environment.
 
 == Includes
 
